@@ -1,5 +1,5 @@
 context:
-  version: "1.24.0"
+  version: "2.4.0"
 
 package:
   name: azure-functions
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/a/azure-functions/azure_functions-${{ version }}.tar.gz
-  sha256: 18ea1607c7a7268b7a1e1bd0cc28c5cc57a9db6baaacddb39ba0e9f865728187
+  sha256: 4b764002c787b860dbee0c8ec02f795bdd2ca0384f8b3860da8369403ee19b01
 
 
 build:
